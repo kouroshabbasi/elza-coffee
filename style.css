@@ -1,0 +1,80 @@
+@font-face {
+    font-family: "leiko-regular";
+    src: url("./assets/font/Leiko-Regular.otf") format("otf");
+}
+
+@font-face {
+    font-family: "dancingscript-bold";
+    src: url("./assets/font/DancingScript-Bold.ttf") format("ttf");
+}
+
+@font-face {
+    font-family: "dancingscript-semibold";
+    src: url("./assets/font/DancingScript-SemiBold.ttf") format("ttf");
+}
+
+@font-face {
+    font-family: "dancingscript-medium";
+    src: url("./assets/font/DancingScript-Medium.ttf") format("ttf");
+}
+
+/* - - - - - html,body,a - - - - - */
+
+html {
+    width: 1440px;
+    margin: auto;
+    background-color: #997D6C;
+}
+
+body {
+    font-family: "leiko-regular";
+    background-color: #221518;
+    border-radius: 5px;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* - - - - - root - - - - - */
+
+:root {
+    --menu-text-color: #FFF8E8;
+}
+
+/* - - - - - header - - - - - */
+
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0px 34px;
+}
+
+.header .right-section {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    padding: 30px 0px;
+}
+
+.header .right-section .svg-box {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+}
+
+.header .right-section .menu {
+    list-style: none;
+    margin: 0px;
+    padding: 0px;
+    display: flex;
+    align-items: center;
+    gap: 42px;
+}
+
+.header .right-section .menu .item {
+    color: var(--menu-text-color);
+    font-size: 20px;
+    font-weight: 400;
+}   
