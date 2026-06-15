@@ -5,17 +5,17 @@
 
 @font-face {
     font-family: "dancingscript-bold";
-    src: url("./assets/font/DancingScript-Bold.ttf") format("ttf");
+    src: url("./assets/font/DancingScript-Bold.ttf") format("truetype");
 }
 
 @font-face {
     font-family: "dancingscript-semibold";
-    src: url("./assets/font/DancingScript-SemiBold.ttf") format("ttf");
+    src: url("./assets/font/DancingScript-SemiBold.ttf") format("truetype");
 }
 
 @font-face {
     font-family: "dancingscript-medium";
-    src: url("./assets/font/DancingScript-Medium.ttf") format("ttf");
+    src: url("./assets/font/DancingScript-Medium.ttf") format("truetype");
 }
 
 /* - - - - - html,body,a - - - - - */
@@ -91,6 +91,51 @@ a {
 
 .hero-section .right-section {
     position: absolute;
+    margin-left: 100px;
+}
+
+.hero-section .right-section .title {
+    font-family: "dancingscript-bold";
+    font-size: 112px;
+    font-weight: 700;
+    color: transparent;
+    -webkit-text-stroke: 2px #F8E4BE;
+    background: linear-gradient(90deg,
+            #F8E4BE 20%,
+            #FFF3E0 37%,
+            #FFF8E8 52%,
+            #DFC39D 73%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    text-shadow:
+        2px 2px 0px #221518,
+        4px 4px 8px rgba(0, 0, 0, 0.4);
+}
+
+.hero-section .right-section .description {
+    font-size: 24px;
+    color: #DABB9E;
+    width: 472px;
+    line-height: 195%;
+}
+
+.hero-section .right-section .buttons {
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    gap: 30px;
+}
+
+.hero-section .right-section .buttons .shop-now-button {
+    height: 55px;
+    width: 187px;
+    display: flex;
+    align-items: center;
+    background-color: #67564C;
+    color: #F8E4BE;
+    padding: 12px 36px;
+    font-size: 24px;
+    border-radius: 200px;
 }
 
 .hero-section .hero-image-box {
