@@ -137,7 +137,7 @@ a {
     display: flex;
     color: #F8E4BE;
     align-items: center;
-    border-radius: 200px;
+    border-radius: 49px;
     justify-content: center;
     border: 2px solid transparent;
     font-size: 20px;
@@ -164,7 +164,7 @@ a {
     display: flex;
     align-items: center;
     justify-content: center;
-    border-radius: 200px;
+    border-radius: 49px;
     border: 2px solid transparent;
     font-size: 20px;
     background:
@@ -188,9 +188,12 @@ a {
     justify-content: end;
     width: 366px;
     height: 247px;
+    margin-left: 26.500px;
     background: rgba(74, 39, 33, 0.85);
     backdrop-filter: blur(33.94px);
     border-radius: 50px 50px 0px 0px;
+    border-top: 3.77px solid #855947;
+    border-left: 3.77px solid #855947;
 }
 
 .hero-section .right-section .box .cup1-image {
@@ -229,7 +232,7 @@ a {
     font-family: "leiko-regular";
     padding: 5px 9px;
     border: none;
-    border-radius: 200px;
+    border-radius: 49px;
     background: transparent;
     color: #F8E4BE;
     cursor: pointer;
@@ -263,11 +266,37 @@ a {
 .hero-section .hero-image-box {
     width: 1292px;
     margin-top: -90px;
-    margin-left: 150px;
+    margin-left: 148px;
 }
 
 .hero-section .hero-image-box .hero-image {
     width: 1292px;
     height: 100%;
     border-radius: 5px;
+}
+
+/* - - - - - our story section - - - - - */
+
+.our-story-section {
+    margin-top: 100px;
+}
+
+.our-story-section .swiper {
+    width: 100%;
+}
+
+.our-story-section .swiper .swiper-wrapper {
+    width: 100%;
+}
+
+.our-story-section .swiper .swiper-wrapper .swiper-slide {
+    width: 1187px;
+    margin: auto;
+    border-radius: 35px;
+}
+
+.our-story-section .swiper .swiper-wrapper .swiper-slide .box {
+    width: 1175px;
+    background: #AD714A59;
+    border-radius: 35px;
 }
