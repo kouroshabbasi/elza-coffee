@@ -359,9 +359,8 @@ a {
     line-height: 135%;
     color: #FFFFFF;
     text-align: end;
-    margin-left: auto;
     text-decoration: underline white;
     display: flex;
     justify-content: end;
-    margin: 0px 56px -10px 0px;
+    margin: 20px 56px -30px 0px;
 }
