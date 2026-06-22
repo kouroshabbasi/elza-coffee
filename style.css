@@ -373,3 +373,54 @@ a {
     height: 16px;
     width: 16px;
 }
+
+/* - - - - - services section - - - - - */
+
+.services-section {
+    margin-top: 164px;
+}
+
+.services-section .title {
+    font-family: "dancingscript-bold";
+    text-align: center;
+    font-size: 64px;
+    margin: 0px;
+    background: linear-gradient(71deg,
+            #F8E4BE 20%,
+            #FFF3E0 37%,
+            #FFF8E8 52%,
+            #DFC39D 73%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.services-section .boxes {
+    width: 1175px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 81px;
+    margin: auto;
+    margin-top: 64px;
+}
+
+.services-section .boxes .box {
+    background-color: #54372A;
+    border-radius: 35px;
+    padding: 40px;
+    width: 170px;
+    height: 225px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 18px;
+}
+
+.services-section .boxes .box .box-text {
+    font-size: 16px;
+    color: #F8E4BE;
+    margin: 0px;
+    width: 112px;
+    text-align: center;
+}
