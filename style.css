@@ -303,7 +303,7 @@ a {
     position: absolute;
     inset: 0;
     border-radius: 45px;
-    padding: 2px;
+    padding: 1px 2px;
 
     background: radial-gradient(ellipse at top left,
             #A8715C 0%,
@@ -428,23 +428,13 @@ a {
 /* - - - - - offer section - - - - - */
 
 .offer-section {
-    margin-top: 83px;
-}
-
-.offer-section {
-    width: 100%;
-    height: 490px;
-}
-
-.offer-section {
-    width: 100%;
+    margin-top: 215px;
 }
 
 .offer-section .box-border {
     width: 1187px;
     margin: auto;
-    margin-top: 30px;
-    padding: 12px 0px 12px 12px;
+    padding: 12px 12px 12px 0px;
     position: relative;
 }
 
@@ -453,9 +443,9 @@ a {
     position: absolute;
     inset: 0;
     border-radius: 45px;
-    padding: 2px;
+    padding: 1px 2px;
 
-    background: radial-gradient(ellipse at top left,
+    background: radial-gradient(ellipse at top right,
             #A8715C 0%,
             #221518 27.5%,
             rgba(34, 21, 24, 0) 87.5%);
@@ -472,7 +462,7 @@ a {
 .offer-section .box-border .box {
     width: 1175px;
     height: 378px;
-    background: #AD714A59;
+    background: #53362A;
     border-radius: 35px;
     display: flex;
     align-items: center;
@@ -480,40 +470,55 @@ a {
     margin: auto;
 }
 
-.offer-section .box-border .box .box-image {
-    position: relative;
-    margin: -54px 0px 0px -20px;
-}
-
 .offer-section .box-border .box .box-title {
     font-family: "dancingscript-bold";
-    font-size: 54px;
-    line-height: 210%;
-    text-align: end;
+    font-size: 56px;
+    line-height: 168%;
+    text-align: start;
     color: #F8E4BE;
     text-shadow: 1px 1px 10px black;
-    margin: -140px 70px 0px 0px;
+    margin: -54px 0px 0px 61px;
     position: relative;
+}
+
+.offer-section .box-border .box .subtitle {
+    color: #F8E4BE;
+    margin: 12px 0px 0px 61px;
+    line-height: 218.5%;
+    font-size: 30px;
+}
+
+.offer-section .box-border .box .subtitle .span {
+    font-size: 48px;
 }
 
 .offer-section .box-border .box .description {
-    margin: 0px 56px 0px 0px;
-    width: 592px;
-    height: 241px;
+    margin: 12px 0px 0px 61px;
+    width: 619px;
     font-size: 18px;
     line-height: 218.5%;
     color: #FFFFFF;
-    text-align: justify;
     text-transform: capitalize;
 }
 
-.offer-section .box-border .box .more-option {
-    font-size: 20px;
-    line-height: 135%;
-    color: #FFFFFF;
-    text-align: end;
-    text-decoration: underline white;
+.offer-section .box-border .box .shop-now-button {
+    font-family: "leiko-regular";
+    width: 187px;
+    height: 55px;
     display: flex;
-    justify-content: end;
-    margin: 20px 56px -30px 0px;
+    align-items: center;
+    justify-content: center;
+    color: #F8E4BE;
+    border-radius: 49px;
+    border: 2px solid transparent;
+    font-size: 22px;
+    margin: 34px 0px 33px 61px;
+    background:
+        linear-gradient(#866B56, #866B56) padding-box,
+        linear-gradient(56deg,
+            #E0A872 0%,
+            #F8E4BE 44%,
+            #FFF3E0 55%,
+            #E0A872 100%) border-box;
+    cursor: pointer;
 }
