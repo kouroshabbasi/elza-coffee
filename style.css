@@ -36,6 +36,11 @@ a {
     text-decoration: none;
 }
 
+input {
+    outline: none;
+    border: none;
+}
+
 /* - - - - - root - - - - - */
 
 :root {
@@ -380,9 +385,12 @@ a {
     margin-top: 164px;
 }
 
-.services-section .title {
-    font-family: "dancingscript-bold";
+.services-section .title-box {
     text-align: center;
+}
+
+.services-section .title-box .title {
+    font-family: "dancingscript-bold";
     font-size: 64px;
     margin: 0px;
     background: linear-gradient(71deg,
@@ -393,6 +401,7 @@ a {
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;
+    display: inline-block;
 }
 
 .services-section .boxes {
@@ -516,6 +525,153 @@ a {
     background:
         linear-gradient(#866B56, #866B56) padding-box,
         linear-gradient(56deg,
+            #E0A872 0%,
+            #F8E4BE 44%,
+            #FFF3E0 55%,
+            #E0A872 100%) border-box;
+    cursor: pointer;
+}
+
+/* - - - - - reserve a table section - - - - - */
+
+.reserve-a-table-section {
+    margin-top: 213px;
+    height: 640px;
+    background-color: #53362A;
+}
+
+.reserve-a-table-section .title-box {
+    text-align: center;
+}
+
+.reserve-a-table-section .title-box .title {
+    display: inline-block;
+    font-family: "dancingscript-bold";
+    font-size: 64px;
+    margin: -100px 0px 0px 0px;
+    background: linear-gradient(80deg,
+            #F8E4BE 20%,
+            #FFF3E0 37%,
+            #FFF8E8 52%,
+            #DFC39D 73%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.reserve-a-table-section .box-reserve {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0px 129px;
+    margin: 54px 0px;
+}
+
+.reserve-a-table-section .box-reserve .reserve-form {
+    width: 540px;
+    height: 410px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 34px;
+}
+
+.reserve-a-table-section .box-reserve .reserve-form .input-box {
+    width: 100%;
+    background-color: #FFFFFF;
+    height: 54px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    border-radius: 12px;
+    padding: 14px 12px;
+}
+
+.reserve-a-table-section .box-reserve .reserve-form .input-box #date-input {
+    width: 100%;
+    height: 54px;
+    font-size: 20px;
+}
+
+.reserve-a-table-section .box-reserve .reserve-form .input-box #name-input {
+    width: 100%;
+    height: 54px;
+    font-size: 20px;
+}
+
+.reserve-a-table-section .box-reserve .reserve-form .input-box #phone-input {
+    width: 100%;
+    height: 54px;
+    font-size: 20px;
+}
+
+.reserve-a-table-section .box-reserve .reserve-form .row {
+    display: flex;
+    align-items: center;
+    gap: 37px;
+    width: 100%;
+    height: 54px;
+}
+
+.reserve-a-table-section .box-reserve .reserve-form .row .input-box {
+    width: 251.5px;
+    background-color: #FFFFFF;
+    height: 54px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    border-radius: 12px;
+    padding: 14px 12px;
+}
+
+.reserve-a-table-section .box-reserve .reserve-form .row .input-box #time-input {
+    width: 100%;
+    height: 54px;
+    font-size: 20px;
+}
+
+.reserve-a-table-section .box-reserve .reserve-form .row .input-box #guest-select {
+    width: 100%;
+    height: 54px;
+    border: none;
+    outline: none;
+    color: #9D8781;
+    font-size: 20px;
+}
+
+.reserve-a-table-section .box-reserve .reserve-form .row-2 {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    width: 100%;
+    height: 54px;
+}
+
+.reserve-a-table-section .box-reserve .reserve-form .row-2 .input-box {
+    width: 322px;
+    height: 54px;
+}
+
+.reserve-a-table-section .box-reserve .reserve-form .row-2 .input-box #email-input {
+    width: 100%;
+    height: 54px;
+    font-size: 20px;
+}
+
+.reserve-a-table-section .box-reserve .reserve-form .row-2 .reserve-button {
+    font-family: "leiko-regular";
+    width: 198px;
+    height: 54px;
+    color: #F8E4BE;
+    border-radius: 49px;
+    border: 2px solid transparent;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+    background:
+        linear-gradient(#644639, #644639) padding-box,
+        linear-gradient(57deg,
             #E0A872 0%,
             #F8E4BE 44%,
             #FFF3E0 55%,
