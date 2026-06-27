@@ -678,3 +678,86 @@ input {
             #E0A872 100%) border-box;
     cursor: pointer;
 }
+
+/* - - - - - reserve a table section - - - - - */
+
+.recommended-section {
+    margin-top: 148px;
+}
+
+.recommended-section .title-box {
+    text-align: center;
+}
+
+.recommended-section .title-box .title {
+    display: inline-block;
+    font-family: "dancingscript-bold";
+    font-size: 64px;
+    margin: 0px;
+    background: linear-gradient(79deg,
+            #F8E4BE 20%,
+            #FFF3E0 37%,
+            #FFF8E8 52%,
+            #DFC39D 73%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.recommended-section .recommended-swiper .swiper-wrapper .swiper-slide .box {
+    border-radius: 35px;
+    width: 367px;
+    height: 398.21px;
+    background-color: #53362A;
+    margin-top: 64px;
+}
+
+.recommended-section .recommended-swiper .swiper-wrapper .swiper-slide .box .info-svg-icon {
+    position: absolute;
+    margin: 20px 0px 0px 24px;
+}
+
+.recommended-section .recommended-swiper .swiper-wrapper .swiper-slide .box .image-box {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.recommended-section .recommended-swiper .swiper-wrapper .swiper-slide .box .box-buy-svg-icon {
+    display: flex;
+    align-items: center;
+    justify-content: end;
+    padding-right: 13px;
+}
+
+.recommended-section .recommended-swiper .swiper-wrapper .swiper-slide .box .box-buy-svg-icon .buy-svg-icon {
+    position: absolute;
+    margin-bottom: 55px;
+}
+
+.recommended-section .recommended-swiper .swiper-wrapper .swiper-slide .box .text-box {
+    width: 100%;
+    height: 67px;
+    background-color: #6D544A;
+    border-radius: 0px 0px 35px 35px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+}
+
+.recommended-section .recommended-swiper .swiper-wrapper .swiper-slide .box .text-box .text {
+    font-size: 16px;
+    line-height: 210%;
+    color: #FFFFFF;
+    margin: 0px;
+}
+
+.recommended-section .recommended-swiper .swiper-wrapper .swiper-slide .box .text-box .line {
+    width: 1px;
+    height: 21.65px;
+    background: linear-gradient(to bottom,
+            transparent 16%,
+            #B59183 52%,
+            transparent 99%);
+}
