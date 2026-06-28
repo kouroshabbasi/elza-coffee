@@ -286,16 +286,12 @@ input {
     margin-top: 83px;
 }
 
-.our-story-section .swiper {
+.our-story-section .our-story-swiper {
     width: 100%;
     height: 490px;
 }
 
-.our-story-section .swiper .swiper-wrapper {
-    width: 100%;
-}
-
-.our-story-section .swiper .swiper-wrapper .swiper-slide .box-border {
+.our-story-section .our-story-swiper .swiper-wrapper .swiper-slide .box-border {
     width: 1187px;
     margin: auto;
     margin-top: 30px;
@@ -303,7 +299,7 @@ input {
     position: relative;
 }
 
-.our-story-section .swiper .swiper-wrapper .swiper-slide .box-border::before {
+.our-story-section .our-story-swiper .swiper-wrapper .swiper-slide .box-border::before {
     content: "";
     position: absolute;
     inset: 0;
@@ -324,7 +320,7 @@ input {
     pointer-events: none;
 }
 
-.our-story-section .swiper .swiper-wrapper .swiper-slide .box-border .box {
+.our-story-section .our-story-swiper .swiper-wrapper .swiper-slide .box-border .box {
     width: 1175px;
     height: 378px;
     background: #AD714A59;
@@ -335,12 +331,12 @@ input {
     margin: auto;
 }
 
-.our-story-section .swiper .swiper-wrapper .swiper-slide .box-border .box .box-image {
+.our-story-section .our-story-swiper .swiper-wrapper .swiper-slide .box-border .box .box-image {
     position: relative;
     margin: -54px 0px 0px -20px;
 }
 
-.our-story-section .swiper .swiper-wrapper .swiper-slide .box-border .box .box-title {
+.our-story-section .our-story-swiper .swiper-wrapper .swiper-slide .box-border .box .box-title {
     font-family: "dancingscript-bold";
     font-size: 54px;
     line-height: 210%;
@@ -351,7 +347,7 @@ input {
     position: relative;
 }
 
-.our-story-section .swiper .swiper-wrapper .swiper-slide .box-border .box .description {
+.our-story-section .our-story-swiper .swiper-wrapper .swiper-slide .box-border .box .description {
     margin: 0px 56px 0px 0px;
     width: 592px;
     height: 241px;
@@ -362,7 +358,7 @@ input {
     text-transform: capitalize;
 }
 
-.our-story-section .swiper .swiper-wrapper .swiper-slide .box-border .box .more-option {
+.our-story-section .our-story-swiper .swiper-wrapper .swiper-slide .box-border .box .more-option {
     font-size: 20px;
     line-height: 135%;
     color: #FFFFFF;
@@ -373,7 +369,7 @@ input {
     margin: 20px 56px -30px 0px;
 }
 
-.our-story-section .swiper .swiper-pagination .swiper-pagination-bullet {
+.our-story-section .our-story-swiper .swiper-pagination .swiper-pagination-bullet {
     background-color: #744F40;
     height: 16px;
     width: 16px;
@@ -702,6 +698,12 @@ input {
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;
+    margin-bottom: 64px;
+}
+
+.recommended-section .recommended-swiper {
+    max-width: 1173px;
+    margin: 0 auto;
 }
 
 .recommended-section .recommended-swiper .swiper-wrapper .swiper-slide .box {
@@ -709,7 +711,6 @@ input {
     width: 367px;
     height: 398.21px;
     background-color: #53362A;
-    margin-top: 64px;
 }
 
 .recommended-section .recommended-swiper .swiper-wrapper .swiper-slide .box .info-svg-icon {
@@ -760,4 +761,18 @@ input {
             transparent 16%,
             #B59183 52%,
             transparent 99%);
+}
+
+.recommended-section .recommended-swiper .recommended-navigation {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin-top: 64px;
+}
+
+.recommended-section .recommended-swiper .recommended-navigation .swiper-button-prev,
+.recommended-section .recommended-swiper .recommended-navigation .swiper-button-next {
+    position: static;
+    margin: 0;
 }
