@@ -544,7 +544,7 @@ input {
     display: inline-block;
     font-family: "dancingscript-bold";
     font-size: 64px;
-    margin: -100px 0px 0px 0px;
+    transform: translateY(-55px);
     background: linear-gradient(80deg,
             #F8E4BE 20%,
             #FFF3E0 37%,
