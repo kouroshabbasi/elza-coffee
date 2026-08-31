@@ -813,6 +813,7 @@ input {
 
 .popular-menu-section .menu .menu-list-left {
     position: absolute;
+    bottom: 0;
 }
 
 .popular-menu-section .menu .menu-list-left .menu-list {
@@ -820,7 +821,8 @@ input {
     display: flex;
     flex-direction: column;
     gap: 98px;
-    margin-top: 235px;
+    margin: 0px;
+    padding: 0px 0px 0px 50px;
 }
 
 .popular-menu-section .menu .menu-list-left .menu-list .menu-item {
@@ -870,6 +872,7 @@ input {
     flex-direction: column;
     gap: 98px;
     margin: 0px;
+    padding: 0px 50px 0px 0px;
 }
 
 .popular-menu-section .menu .menu-list-right .menu-list .menu-item {
@@ -905,6 +908,7 @@ input {
     display: flex;
     justify-content: end;
     padding-right: 138px;
+    margin: 67px 0px 0px 0px;
 }
 
 .popular-menu-section .our-menu-box .link {
