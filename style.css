@@ -808,6 +808,7 @@ input {
             #221518 45%,
             #221518 75%,
             #221518 100%);
+    position: relative;
 }
 
 .popular-menu-section .menu .menu-list-left {
@@ -822,11 +823,17 @@ input {
     margin-top: 235px;
 }
 
+.popular-menu-section .menu .menu-list-left .menu-list .menu-item {
+    display: flex;
+    flex-direction: column;
+    height: 88px;
+}
+
 .popular-menu-section .menu .menu-list-left .menu-list .menu-item .item-information {
     display: flex;
     align-items: center;
     padding: 0px 0px 0px 20px;
-    gap: 96px;
+    justify-content: space-between;
 }
 
 .popular-menu-section .menu .menu-list-left .menu-list .menu-item .item-information .price {
@@ -851,6 +858,49 @@ input {
     position: relative;
 }
 
+.popular-menu-section .menu .menu-list-right {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+}
+
+.popular-menu-section .menu .menu-list-right .menu-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 98px;
+    margin: 0px;
+}
+
+.popular-menu-section .menu .menu-list-right .menu-list .menu-item {
+    display: flex;
+    flex-direction: column;
+    height: 88px;
+}
+
+.popular-menu-section .menu .menu-list-right .menu-list .menu-item .item-information {
+    display: flex;
+    align-items: center;
+    padding: 0px 20px 0px 0px;
+    justify-content: space-between;
+}
+
+.popular-menu-section .menu .menu-list-right .menu-list .menu-item .item-information .price {
+    color: #F8E4BE;
+    font-size: 24px;
+    font-family: "dancingscript-semibold";
+    line-height: 67.5%;
+    margin: 0px;
+}
+
+.popular-menu-section .menu .menu-list-right .menu-list .menu-item .item-information .title {
+    color: #F8E4BE;
+    font-size: 48px;
+    font-family: "dancingscript-semibold";
+    line-height: 67.5%;
+    margin: 0px 0px 8px 0px;
+}
+
 .popular-menu-section .our-menu-box {
     display: flex;
     justify-content: end;
@@ -868,40 +918,4 @@ input {
     font-size: 32px;
     line-height: 67.5%;
     color: #F8E4BE;
-}
-
-.popular-menu-section .menu .menu-list-right {
-    position: absolute;
-    right: 0;
-}
-
-.popular-menu-section .menu .menu-list-right .menu-list {
-    list-style: none;
-    display: flex;
-    flex-direction: column;
-    gap: 98px;
-    margin: 0px;
-}
-
-.popular-menu-section .menu .menu-list-right .menu-list .menu-item .item-information {
-    display: flex;
-    align-items: center;
-    padding: 0px 20px 0px 0px;
-    gap: 96px;
-}
-
-.popular-menu-section .menu .menu-list-right .menu-list .menu-item .item-information .price {
-    color: #F8E4BE;
-    font-size: 24px;
-    font-family: "dancingscript-semibold";
-    line-height: 67.5%;
-    margin: 0px;
-}
-
-.popular-menu-section .menu .menu-list-right .menu-list .menu-item .item-information .title {
-    color: #F8E4BE;
-    font-size: 48px;
-    font-family: "dancingscript-semibold";
-    line-height: 67.5%;
-    margin: 0px 0px 8px 0px;
 }
