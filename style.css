@@ -828,7 +828,9 @@ input {
 .popular-menu-section .menu .menu-list-left .menu-list .menu-item {
     display: flex;
     flex-direction: column;
+    justify-content: center;
     height: 88px;
+    width: 354px;
 }
 
 .popular-menu-section .menu .menu-list-left .menu-list .menu-item .item-information {
@@ -870,6 +872,7 @@ input {
     list-style: none;
     display: flex;
     flex-direction: column;
+    align-items: end;
     gap: 98px;
     margin: 0px;
     padding: 0px 50px 0px 0px;
@@ -878,7 +881,9 @@ input {
 .popular-menu-section .menu .menu-list-right .menu-list .menu-item {
     display: flex;
     flex-direction: column;
+    justify-content: center;
     height: 88px;
+    width: 354px;
 }
 
 .popular-menu-section .menu .menu-list-right .menu-list .menu-item .item-information {
