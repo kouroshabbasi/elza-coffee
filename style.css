@@ -965,7 +965,7 @@ input {
     height: 378px;
 }
 
-.our-blog-section .our-blog-swiper .swiper-slide {
+.our-blog-section .our-blog-swiper .swiper-wrapper .swiper-slide {
     width: 534px;
     flex-shrink: 0;
 }
@@ -1025,4 +1025,37 @@ input {
     color: #F8E4BE;
     width: 20.5px;
     height: 35.5px;
+}
+
+/* - - - - - customer review section - - - - - */
+
+.customer-review-section {
+    margin-top: 195px;
+}
+
+.customer-review-section .title-box {
+    text-align: center;
+}
+
+.customer-review-section .title-box .title {
+    display: inline-block;
+    font-family: "dancingscript-bold";
+    font-size: 64px;
+    margin: 0px 0px 0px 0px;
+    transform: translateY(0px);
+    background: linear-gradient(81deg,
+            #F8E4BE 20%,
+            #FFF3E0 37%,
+            #FFF8E8 52%,
+            #DFC39D 73%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;  
+}
+
+.customer-review-section .customer-review-swiper {
+    width: 1175px;
+    height: 461px;
+    border-radius: 35px;
+    background-image: url("./assets/images/customer.png");
 }
