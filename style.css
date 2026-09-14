@@ -1059,3 +1059,10 @@ input {
     border-radius: 35px;
     background-image: url("./assets/images/customer.png");
 }
+
+.customer-review-section .customer-review-swiper .swiper-button-prev,
+.customer-review-section .customer-review-swiper .swiper-button-next {
+    color: #F8E4BE;
+    width: 20.5px;
+    height: 35.5px;
+}
