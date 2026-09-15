@@ -1050,7 +1050,7 @@ input {
             #DFC39D 73%);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
-    background-clip: text;  
+    background-clip: text;
 }
 
 .customer-review-section .customer-review-swiper {
@@ -1058,6 +1058,41 @@ input {
     height: 461px;
     border-radius: 35px;
     background-image: url("./assets/images/customer.png");
+}
+
+.customer-review-section .customer-review-swiper .swiper-wrapper .swiper-slide .box {
+    background: rgba(102, 55, 29, 0.75);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 22px;
+    padding: 21px 5px 15px 5px;
+    width: 342px;
+    height: 362px;
+    border-radius: 15px 15px 0px 0px;
+}
+
+.customer-review-section .customer-review-swiper .swiper-wrapper .swiper-slide .box .box-title {
+    font-size: 16px;
+    line-height: 150.5%;
+    color: #F0E3D0;
+    text-align: center;
+    letter-spacing: 3.5%;
+    margin: 0px;
+    width: 62px;
+}
+
+.customer-review-section .customer-review-swiper .swiper-wrapper .swiper-slide .box .text {
+    font-size: 12px;
+    line-height: 150.5%;
+    color: #F0E3D0;
+    text-align: center;
+    letter-spacing: 3.5%;
+    margin: 0px;
+    width: 285px;
+    height: 72px;
 }
 
 .customer-review-section .customer-review-swiper .swiper-button-prev,

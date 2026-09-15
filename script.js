@@ -1,4 +1,4 @@
-const swiper = new Swiper('.our-story-swiper', {
+const ourStorySwiper = new Swiper('.our-story-swiper', {
     slidesPerView: 1,
 
     direction: 'horizontal',
