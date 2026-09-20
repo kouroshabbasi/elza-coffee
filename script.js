@@ -28,3 +28,37 @@ const ourBlogSwiper = new Swiper('.our-blog-swiper', {
         prevEl: '.our-blog-navigation .swiper-button-prev',
     },
 });
+
+const customerReviewSwiper = new Swiper(".customer-review-swiper", {
+    slidesPerView: 3.2,
+    spaceBetween: 10,
+
+    centeredSlides: true,
+    initialSlide: 2,
+
+    // loop: true,
+
+    speed: 600,
+
+    navigation: {
+        nextEl: ".customer-review-swiper .swiper-button-next",
+        prevEl: ".customer-review-swiper .swiper-button-prev",
+    },
+
+    breakpoints: {
+        0: {
+            slidesPerView: 1.3,
+            spaceBetween: 10,
+        },
+
+        768: {
+            slidesPerView: 2.3,
+            spaceBetween: 10,
+        },
+
+        1024: {
+            slidesPerView: 3.2,
+            spaceBetween: 10,
+        }
+    }
+});

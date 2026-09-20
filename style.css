@@ -1074,6 +1074,10 @@ input {
     border-radius: 15px 15px 0px 0px;
 }
 
+.customer-review-section .customer-review-swiper .swiper-wrapper .swiper-slide .box img {
+    width: 100px;
+}
+
 .customer-review-section .customer-review-swiper .swiper-wrapper .swiper-slide .box .box-title {
     font-size: 16px;
     line-height: 150.5%;
