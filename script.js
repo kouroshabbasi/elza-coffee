@@ -30,8 +30,8 @@ const ourBlogSwiper = new Swiper('.our-blog-swiper', {
 });
 
 const customerReviewSwiper = new Swiper(".customer-review-swiper", {
-    slidesPerView: 3.2,
-    spaceBetween: 10,
+    slidesPerView: 'auto',
+    spaceBetween: 14,
 
     centeredSlides: true,
     initialSlide: 2,
@@ -47,18 +47,18 @@ const customerReviewSwiper = new Swiper(".customer-review-swiper", {
 
     breakpoints: {
         0: {
-            slidesPerView: 1.3,
-            spaceBetween: 10,
+            slidesPerView: 1.34,
+            spaceBetween: 14,
         },
 
         768: {
-            slidesPerView: 2.3,
-            spaceBetween: 10,
+            slidesPerView: 2.34,
+            spaceBetween: 14,
         },
 
         1024: {
-            slidesPerView: 3.2,
-            spaceBetween: 10,
+            slidesPerView: 3.34,
+            spaceBetween: 14,
         }
     }
 });
