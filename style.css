@@ -1145,6 +1145,7 @@ input {
     margin: 0px;
     width: 285px;
     height: 72px;
+    text-transform: capitalize;
 }
 
 .customer-review-section .customer-review-swiper .swiper-button-prev,
@@ -1153,4 +1154,70 @@ input {
     width: 20.5px;
     height: 35.5px;
     margin: 0px 20px 0px 20px;
+}
+
+/* - - - - - newsletter section - - - - - */
+
+.newsletter-section {
+    margin-top: 185px;
+    height: 357px;
+    background-color: rgba(173, 113, 74, 0.35);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 54px;
+}
+
+.newsletter-section .text {
+    color: #F8E4BE;
+    font-size: 21px;
+    line-height: auto;
+    text-transform: capitalize;
+    margin: 0px;
+}
+
+.newsletter-section .newsletter-form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 54px;
+}
+
+.newsletter-section .newsletter-form .email-input {
+    width: 540px;
+    height: 54px;
+    background-color: #FFFFFF;
+    border-radius: 12px;
+    padding: 14px 24px 14px 12px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.newsletter-section .newsletter-form .email-input #email-address {
+    width: 100%;
+    height: 54px;
+    font-size: 20px;
+}
+
+.newsletter-section .newsletter-form .subscribe-button {
+    font-family: "leiko-regular";
+    width: 183px;
+    height: 55px;
+    color: #F8E4BE;
+    border-radius: 49px;
+    border: 2px solid transparent;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+    background:
+        linear-gradient(#846955, #846955) padding-box,
+        linear-gradient(55deg,
+            #E0A872 0%,
+            #F8E4BE 44%,
+            #FFF3E0 55%,
+            #E0A872 100%) border-box;
+    cursor: pointer;
 }
