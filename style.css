@@ -1223,3 +1223,110 @@ input {
 }
 
 /* - - - - - footer - - - - - */
+
+.footer {
+    height: 437px;
+    margin-top: 200px;
+    background-color: #533529;
+    border-radius: 0px 0px 5px 5px;
+    position: relative;
+    background-image: url("./assets/images/footer\ background.png");
+    background-repeat: no-repeat;
+}
+
+.footer .social-media {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    position: absolute;
+    margin: -27px 88px 0px 0px;
+    right: 0;
+}
+
+.footer .social-media .text {
+    margin: 0px;
+    color: #FFF3E0;
+    font-size: 16px;
+    line-height: auto;
+}
+
+.footer .content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0px 0px 0px 39px;
+}
+
+.footer .content .image {
+    margin-top: -50px;
+}
+
+.footer .content .menus {
+    display: flex;
+    align-items: center;
+    gap: 41px;
+}
+
+.footer .content .menus .menu-box {
+    padding: 20px 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+}
+
+.footer .content .menus .menu-box .menu-title {
+    color: #FFF3E0;
+    font-size: 20px;
+    line-height: auto;
+    margin: 0px;
+}
+
+.footer .content .menus .menu-box .menu {
+    list-style: none;
+    margin: 0px;
+    padding: 0px;
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+}
+
+.footer .content .menus .menu-box .menu .item {
+    color: #FFF3E0;
+    font-size: 16px;
+    line-height: auto;
+}
+
+.footer .content .menus .communication-methods {
+    padding: 20px 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+}
+
+.footer .content .menus .communication-methods .box {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 8px;
+}
+
+.footer .content .menus .communication-methods .box .text {
+    margin: 0px;
+    color: #FFF3E0;
+    font-size: 16px;
+    line-height: auto;
+    text-transform: capitalize;
+}
+
+.footer .final-text {
+    color: rgba(255, 243, 224, 0.65);
+    font-size: 16px;
+    line-height: auto;
+    text-align: center;
+    margin-top: -45px;
+}
+
+.footer .final-text span {
+    color: #FFF3E0;
+    font-size: 18px;
+}
